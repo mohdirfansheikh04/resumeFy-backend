@@ -11,7 +11,7 @@ app.use(cookieParser());
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://your-project.vercel.app"
+        "https://resume-fy-git-main-irfan21.vercel.app"
     ],
     credentials: true,
 }));
