@@ -50,7 +50,7 @@ async function registerUserContrller(req, res) {
         httpOnly: true,
         secure: true,
         sameSite: "none",
-        maxAge: 24 * 60 * 60 * 1000
+        maxAge: 60 * 60 * 1000
     });
 
     res.status(201).json({
@@ -100,7 +100,7 @@ async function loginUserController(req, res){
     httpOnly: true,
     secure: true,
     sameSite: "none",
-    maxAge: 24 * 60 * 60 * 1000
+    maxAge: 60 * 60 * 1000
     });
     res.status(200).json({
         message: "User logged in successfully",
